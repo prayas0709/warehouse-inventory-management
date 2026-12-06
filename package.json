@@ -1,0 +1,9 @@
+{
+  "name": "warehouse-inventory-management",
+  "version": "1.0.0",
+  "description": "Warehouse inventory platform: stock tracking, movements, low-stock alerts and a live dashboard. Zero dependencies.",
+  "main": "src/server.js",
+  "scripts": { "start": "node src/server.js", "seed": "node src/seed.js", "test": "node --test test/*.test.js" },
+  "engines": { "node": ">=22.5" },
+  "license": "MIT"
+}
