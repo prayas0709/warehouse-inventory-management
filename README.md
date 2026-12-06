@@ -1,5 +1,7 @@
 # Stockyard: Warehouse Inventory Management System
 
+**Live demo:** https://stockyard-aciq.onrender.com - seeded demo data, no login. Hosted on the Render free tier, so the first click after idle can take up to a minute to wake.
+
 A multi-warehouse inventory platform: track stock per location, record receipts, shipments, transfers and cycle counts, get reorder alerts, and watch a live dashboard. No dependencies, just Node.js 22.5+.
 
 ![Dashboard](docs/dashboard.png)
