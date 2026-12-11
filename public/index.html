@@ -25,6 +25,18 @@ input,select{background:var(--bg);border:1px solid var(--line);color:var(--tx);p
 button.pri{background:var(--ac);color:#04121f;border:0;padding:9px 16px;border-radius:8px;font-weight:700;cursor:pointer}
 .msg{margin:10px 0;padding:10px 14px;border-radius:8px}.msg.e{background:#7f1d1d}.msg.s{background:#064e3b}
 a{color:var(--ac)}.hide{display:none}.tools{display:flex;gap:10px;margin-bottom:12px}
+
+@media (max-width:820px){
+ header{padding:14px 16px;flex-wrap:wrap;gap:8px}
+ main{padding:16px}
+ .kpis{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .kpi .v{font-size:22px}
+ .grid{grid-template-columns:minmax(0,1fr)}
+ .days{grid-template-columns:minmax(0,1fr)}
+ table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+ th,td{white-space:nowrap;padding:8px}
+ button,select,input{font-size:14px}
+}
 </style></head><body>
 <header><div class="logo">Stock<b>yard</b></div>
 <nav id="nav"><button data-t="dash" class="on">Dashboard</button><button data-t="prod">Products</button><button data-t="act">Move stock</button><button data-t="log">Movements</button></nav></header>
